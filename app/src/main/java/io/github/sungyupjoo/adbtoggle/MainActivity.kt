@@ -34,7 +34,7 @@ class MainActivity : ComponentActivity() {
                         when (state) {
                             State.NO_PERMISSION -> Text("Mac 터미널에서 최초 1회 실행하세요.\n\nadb shell pm grant $packageName android.permission.WRITE_SECURE_SETTINGS")
                             State.UNKNOWN -> Text("설정 확인 실패")
-                            else -> Text("권한 설정 완료 · ${state.name}")
+                            else -> Text("권한 설정 완료 · ${state.name}\n\n홈 화면을 길게 누르고 위젯에서 ADB Toggle을 찾아 추가하세요.")
                         }
                         OutlinedButton(onClick = ::refresh) { Text("다시 확인") }
                     }
@@ -45,5 +45,6 @@ class MainActivity : ComponentActivity() {
 
     private fun refresh() {
         state = controller.read()
+        UsbDebuggingWidget.update(this, state)
     }
 }

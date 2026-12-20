@@ -1,0 +1,30 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="52dp" android:height="72dp"
+    android:viewportWidth="52" android:viewportHeight="72">
+    <!-- Exposed USB connector -->
+    <path android:pathData="M15,41V30Q15,29 16,29H36Q37,29 37,30V41Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="15" android:endX="37" android:startColor="#939EAB" android:centerColor="#F6FBFF" android:endColor="#818C99" />
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#282F3B" android:pathData="M19,32H23V35H19ZM29,32H33V35H29Z" />
+    <path android:fillColor="#607080" android:pathData="M15,38H37V40H15Z" />
+    <group android:translateY="40">
+        <path android:fillColor="#77000000" android:pathData="M8,1H44V25Q44,34 35,34H17Q8,34 8,25Z" />
+        <path android:fillColor="#778293" android:pathData="M10,2H42V24Q42,30 36,30H16Q10,30 10,24Z" />
+        <path android:pathData="M12,0H40Q42,0 42,2V21Q42,27 36,27H16Q10,27 10,21V2Q10,0 12,0">
+            <aapt:attr name="android:fillColor">
+                <gradient android:startX="10" android:endX="42">
+                    <item android:offset="0" android:color="#AAB6C4" />
+                    <item android:offset="0.16" android:color="#FFFFFF" />
+                    <item android:offset="0.78" android:color="#E1E7EF" />
+                    <item android:offset="1" android:color="#94A1B1" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <path android:strokeColor="#FFFFFF" android:strokeWidth="1.2" android:pathData="M13,1H39" />
+        <path android:strokeColor="#303D4D" android:strokeWidth="2" android:pathData="M26,7V21M26,18L20,14V11M26,15L32,11V9" />
+        <path android:fillColor="#303D4D" android:pathData="M26,3L22.5,8H29.5ZM30,6H34V10H30ZM18,11a2,2 0,1 0,4 0a2,2 0,1 0,-4 0M23.5,21a2.5,2.5 0,1 0,5 0a2.5,2.5 0,1 0,-5 0" />
+    </group>
+</vector>

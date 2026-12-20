@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="52dp" android:height="72dp"
+    android:viewportWidth="52" android:viewportHeight="72">
+    <!-- Bevel and recessed metal face -->
+    <path android:pathData="M14,0H38Q52,0 52,14V58Q52,72 38,72H14Q0,72 0,58V14Q0,0 14,0">
+        <aapt:attr name="android:fillColor">
+            <gradient android:endY="72" android:startColor="#C8D1DB" android:centerColor="#58616D" android:endColor="#0A0C10" />
+        </aapt:attr>
+    </path>
+    <path android:pathData="M14,1.5H38Q50.5,1.5 50.5,14V56Q50.5,69 38,69H14Q1.5,69 1.5,56V14Q1.5,1.5 14,1.5">
+        <aapt:attr name="android:fillColor">
+            <gradient android:endX="25" android:endY="66" android:startColor="#56616E" android:centerColor="#2B313C" android:endColor="#151820" />
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#10141C" android:pathData="M20,5H32a3,3 0,0 1,0 6H20a3,3 0,0 1,0 -6" />
+    <path android:fillColor="#424A53" android:pathData="M20,6H32a2,2 0,0 1,0 4H20a2,2 0,0 1,0 -4" />
+    <path android:fillColor="#788391" android:pathData="M10,14H42Q46,14 46,18V20Q46,24 42,24H10Q6,24 6,20V18Q6,14 10,14" />
+    <path android:fillColor="#050609" android:pathData="M10,13H42Q46,13 46,17V19Q46,22 42,22H10Q6,22 6,19V17Q6,13 10,13" />
+    <path android:fillColor="#333845" android:pathData="M14,15H38V17H14Z" />
+</vector>
