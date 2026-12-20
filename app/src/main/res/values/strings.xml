@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">ADB Toggle</string>
+    <string name="widget_name">USB 디버깅</string>
+</resources>
