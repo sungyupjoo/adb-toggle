@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="800" height="304" viewBox="0 0 800 304">
+  <title>ADB Toggle — OFF ↔ ON</title>
+  <defs>
+    <linearGradient id="back" x2="0" y2="1">
+      <stop stop-color="#253144"/><stop offset="1" stop-color="#101722"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#93abd0" opacity=".18"/>
+    </pattern>
+    <linearGradient id="edge" x2="0" y2="1">
+      <stop stop-color="#c8d1db"/><stop offset=".5" stop-color="#58616d"/><stop offset="1" stop-color="#0a0c10"/>
+    </linearGradient>
+    <linearGradient id="face" gradientUnits="userSpaceOnUse" x2="25" y2="66">
+      <stop stop-color="#56616e"/><stop offset=".5" stop-color="#2b313c"/><stop offset="1" stop-color="#151820"/>
+    </linearGradient>
+    <linearGradient id="shell">
+      <stop stop-color="#aab6c4"/><stop offset=".16" stop-color="#fff"/><stop offset=".78" stop-color="#e1e7ef"/><stop offset="1" stop-color="#94a1b1"/>
+    </linearGradient>
+    <linearGradient id="metal">
+      <stop stop-color="#939eab"/><stop offset=".5" stop-color="#f6fbff"/><stop offset="1" stop-color="#818c99"/>
+    </linearGradient>
+    <linearGradient id="cord">
+      <stop stop-color="#86919f"/><stop offset=".5" stop-color="#f4f7fa"/><stop offset="1" stop-color="#828f9d"/>
+    </linearGradient>
+    <radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="26" cy="8" r="14">
+      <stop stop-color="#00ff73" stop-opacity=".63"/><stop offset="1" stop-color="#00ff73" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Shared geometry from the Android widget drawables, in 52 × 72 units. -->
+    <g id="housing">
+      <rect y="2" width="52" height="72" rx="14" fill="#040813" opacity=".4"/>
+      <path fill="url(#edge)" d="M14,0H38Q52,0 52,14V58Q52,72 38,72H14Q0,72 0,58V14Q0,0 14,0"/>
+      <path fill="url(#face)" d="M14,1.5H38Q50.5,1.5 50.5,14V56Q50.5,69 38,69H14Q1.5,69 1.5,56V14Q1.5,1.5 14,1.5"/>
+      <rect x="17" y="5" width="18" height="6" rx="3" fill="#10141c"/>
+      <rect x="18" y="6" width="16" height="4" rx="2" fill="#424a53"/>
+      <path fill="#788391" d="M10,14H42Q46,14 46,18V20Q46,24 42,24H10Q6,24 6,20V18Q6,14 10,14"/>
+      <path fill="#050609" d="M10,13H42Q46,13 46,17V19Q46,22 42,22H10Q6,22 6,19V17Q6,13 10,13"/>
+      <path fill="#333845" d="M14,15H38V17H14Z"/>
+    </g>
+    <g id="plug">
+      <path fill="#000" opacity=".47" d="M8,1H44V25Q44,34 35,34H17Q8,34 8,25Z"/>
+      <path fill="#778293" d="M10,2H42V24Q42,30 36,30H16Q10,30 10,24Z"/>
+      <path fill="url(#shell)" d="M12,0H40Q42,0 42,2V21Q42,27 36,27H16Q10,27 10,21V2Q10,0 12,0"/>
+      <path stroke="#fff" stroke-width="1.2" d="M13,1H39"/>
+      <path fill="none" stroke="#303d4d" stroke-width="2" d="M26,7V21M26,18L20,14V11M26,15L32,11V9"/>
+      <path fill="#303d4d" d="M26,3L22.5,8H29.5ZM30,6H34V10H30ZM18,11a2,2 0,1 0,4 0a2,2 0,1 0,-4 0M23.5,21a2.5,2.5 0,1 0,5 0a2.5,2.5 0,1 0,-5 0"/>
+    </g>
+  </defs>
+  <rect width="800" height="304" rx="24" fill="url(#back)"/>
+  <rect width="800" height="304" rx="24" fill="url(#grid)"/>
+  <g transform="translate(185 36) scale(2.5)">
+    <use xlink:href="#housing"/>
+    <path fill="url(#metal)" d="M15,41V30Q15,29 16,29H36Q37,29 37,30V41Z"/>
+    <path fill="#282f3b" d="M19,32H23V35H19ZM29,32H33V35H29Z"/>
+    <path fill="#607080" d="M15,38H37V40H15Z"/>
+    <use xlink:href="#plug" y="40"/>
+  </g>
+  <path fill="none" stroke="#a1b0c5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M368 117H432l-10 -10M432 135H368l10 10"/>
+  <g transform="translate(485 36) scale(2.5)">
+    <use xlink:href="#housing"/>
+    <path fill="url(#glow)" d="M4,0H48V24H4Z"/>
+    <rect x="17.8" y="5.8" width="16.4" height="4.4" rx="2.2" fill="#50e88a"/>
+    <path stroke="#adefc2" stroke-width="1.6" stroke-linecap="round" d="M20,7.5H32"/>
+    <path fill="url(#cord)" d="M21,47H31V72H21Z"/>
+    <path fill="#a6b1be" d="M18,42H34L32,54H20Z"/>
+    <path stroke="#596476" stroke-width="1.4" d="M19,49H33M20,52H32"/>
+    <use xlink:href="#plug" y="17"/>
+  </g>
+  <g text-anchor="middle" font-family="monospace" font-weight="bold" font-size="22" letter-spacing="2">
+    <text x="250" y="263" fill="#c6d0df">OFF</text>
+    <text x="550" y="263" fill="#73eaa3">ON</text>
+  </g>
+</svg>
