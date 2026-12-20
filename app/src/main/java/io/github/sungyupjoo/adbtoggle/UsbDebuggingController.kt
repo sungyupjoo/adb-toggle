@@ -6,7 +6,9 @@ import android.content.pm.PackageManager
 import android.provider.Settings
 
 class UsbDebuggingController(private val context: Context) {
-    enum class State { ON, OFF, NO_PERMISSION, UNKNOWN }
+    enum class State(val toggleTarget: Int?) {
+        ON(0), OFF(1), NO_PERMISSION(null), UNKNOWN(null)
+    }
 
     fun read(): State {
         if (context.checkSelfPermission(Manifest.permission.WRITE_SECURE_SETTINGS) !=
@@ -25,11 +27,7 @@ class UsbDebuggingController(private val context: Context) {
     }
 
     fun toggle(current: State): State {
-        val target = when (current) {
-            State.ON -> 0
-            State.OFF -> 1
-            else -> return current
-        }
+        val target = current.toggleTarget ?: return current
         return try {
             if (Settings.Global.putInt(context.contentResolver, Settings.Global.ADB_ENABLED, target)) {
                 read()
