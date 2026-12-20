@@ -1,16 +1,16 @@
 # ADB Toggle
 
-개발하면서 USB 디버깅을 켜뒀다가 은행 앱을 쓸때마다 끄고, 다시 은행 일이 종료되면 USB 디버깅을 켜고 하는 일이 번거로워서 만든 위젯 앱입니다.
+개발하면서 USB 디버깅을 켜뒀다가 은행 앱을 쓸 때마다 끄고, 다시 은행 일이 종료되면 USB 디버깅을 켜고 하는 일이 번거로워서 만든 위젯 앱입니다.
 
 개발자 옵션에 들어가는 대신, 홈 화면에서 위젯을 누르는 것으로 USB 디버깅을 ON/OFF 할 수 있습니다.
 
 ![왼쪽은 플러그가 빠지고 LED가 꺼진 상태, 오른쪽은 플러그가 꽂히고 초록색 LED가 켜진 상태](docs/images/widget.svg)
 
-**[최신 APK 다운로드](https://github.com/sungyupjoo/adb-toggle/releases/latest/download/adb-toggle.apk)** · [릴리스 노트 및 SHA-256](https://github.com/sungyupjoo/adb-toggle/releases/latest)
+**[최신 APK 다운로드](https://github.com/sungyupjoo/adb-toggle/releases/latest/download/adb-toggle.apk)** / [릴리스 노트 및 SHA-256](https://github.com/sungyupjoo/adb-toggle/releases/latest)
 
-위젯의 디스플레이대로, USB가 꽂혀있으면 활성화/빠져있으면 꺼진 상태입니다. 누르면 바로 상태를 바꿉니다. 처음 한 번 권한을 부여하면 케이블을 뽑아도 사용할 수 있습니다.
+위젯의 디스플레이대로, USB가 꽂혀 있으면 활성화/빠져있으면 꺼진 상태입니다. 누르면 바로 상태를 바꿉니다. 처음 한 번 권한을 부여하면 케이블을 뽑아도 사용할 수 있습니다.
 
-다만, 이 위젯은 USB 디버깅 설정만 바꾸며 무선 디버깅과 개발자 옵션의 전체 스위치는 건드리지 않습니다.,
+다만, 이 위젯은 USB 디버깅 설정만 바꾸며 무선 디버깅과 개발자 옵션의 전체 스위치는 건드리지 않습니다.
 
 ## 시작하기
 
